@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Між рядків</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="page-wrapper">
+  <header class="header-container">
+
+    <!-- Логотип -->
+    <div class="logo-section">
+      <a href="./main.html" class="logo">
+        <img src="./img/лого.png" alt="Між рядків" class="logo_img">
+      </a>
+      <a href="#" class="logo-button">Всі категорії
+        <span class="burger-menu">&#9776;</span>
+      </a>
+    </div>
+
+    <!-- Меню -->
+    <nav class="menu-section">
+      <ul class="menu_list">
+        <li><a href="./author.html" class="menu__list-link">Автори</a></li>
+        <li><a href="./publisher.html" class="menu__list-link">Видавництво</a></li>
+        <li><a href="./customer.html" class="menu__list-link">Покупцям</a></li>
+      </ul>
+      <div class="search-and-icons">
+
+        <a href="#" class="nav-button">
+            <span class="text">Пошук товарів</span>
+            <span class="search-icon">&#128269;</span>
+        </a>
+    
+        <div class="vhid">
+          <div class="login">
+            <img src="./img/1.png" alt="">
+            <span>Вхід</span>
+          </div>
+        
+          <div class="vhid_2">
+            <img src="./img/2.png" alt="">
+          </div>
+        
+          <div class="vhid_3">
+            <img src="./img/3.png" alt="">
+          </div>
+        </div>
+        
+      <!-- МОДАЛКА -->
+<div class="modal">
+  <div class="box">
+    <span class="close">×</span>
+    <h1>Вхід</h1>
+
+    <p>
+      Авторизуйтесь, щоб оформляти замовлення,
+      додавати товари у бажане
+      та залишати відгуки
+    </p>
+
+    <form class="login-form">
+
+      <input 
+        type="text" 
+        placeholder="Електронна пошта або телефон" 
+        required
+      >
+
+      <input 
+        type="password" 
+        type='password'="Пароль" 
+        required
+      >
+
+      <button type="submit" class="login-btn">
+        Увійти
+      </button>
+
+    </form>
+
+  </div>
+</div>
+
+
+      </header>
+    </div>
+</nav>
+
+
+<div class="header_img">
+    <img src="./img/10.png" alt="">
+</div>
+
+
+
+
+<div class="text_main">
+    Книжковий онлайн-магазин Між рядків 
+</div>
+
+<div class="text_main_1">
+    Хіти продажів
+</div>
+
+<div class="carousel-container">
+<button class="arrow left" onclick="scrollBooks(this, -1)">❮</button>
+<button class="arrow right" onclick="scrollBooks(this, 1)">❯</button>
+    <div class="carousel" id="carousel">
+  
+      <!-- КАРТКА 1 -->
+      <div class="card">
+        <div class="badges">
+          <span class="badge">Новинка</span>
+          <span class="badge">Бестселер</span>
+        </div>
+        <a href="./buria.html">
+            <img src="./img/буря_1.png" alt="">
+        </a>
+        <h3>Буря</h3>
+        <h4>Фріда Мак-Фадден</h4>
+        <p class="price">399 ₴</p>
+        <button class="buy-btn">Купити</button>
+      </div>
+  
+      <!-- КАРТКА 2 -->
+      <div class="card">
+        <div class="badges">
+          <span class="badge">Новинка</span>
+          <span class="badge">Бестселер</span>
+        </div>
+        <a href="./king.html">
+            <img src="./img/король_гніву_1.png" alt="">
+        </a>
+        <h3 class="h3_1">Король гніву</h3>
+        <h4_1>Анна Хван</h4_1>
+        <p class="price_1">569 ₴</p>
+        <button class="buy-btn-1">Купити</button>
+      </div>
+  
+      <!-- КАРТКА 3 -->
+      <div class="card">
+        <div class="badges">
+          <span class="badge">Новинка</span>
+          <span class="badge">Бестселер</span>
+        </div>
+        <a href="./secret.html">
+            <img src="./img/секрет_служниці_1.png" alt="">
+        </a>
+        <h3 class="h3_2">Секрет служниці</h3>
+        <h4>Фріда Мак-Фадден</h4>
+        <p class="price_2">304 ₴</p>
+        <button class="buy-btn-2">Купити</button>
+      </div>
+  
+      <!-- КАРТКА 4 -->
+      <div class="card">
+        <div class="badges">
+          <span class="badge">Новинка</span>
+          <span class="badge">Бестселер</span>
+        </div>
+        <a href="./bridjerton.html">
+            <img src="./img/бріджертони.png" alt="">
+        </a>
+        <h3 class="h3_3">Пропозиція джентельмена</h3>
+        <h4_2>Джулія Куїнн</h4_2>
+        <p class="price">287 ₴</p>
+        <button class="buy-btn">Купити</button>
+      </div>
+  
+      <!-- Книга 5 -->
+      <div class="card">
+        <div class="badges">
+          <span class="badge">Новинка</span>
+          <span class="badge">Бестселер</span>
+        </div>
+        <a href="./area.html">
+            <img src="./img/дшіт_1.png" alt="">
+        </a>
+        <h3_4>Двір холоду і зоряного сяйва</h3_4>
+        <h4_3>Сара Джанет Маас</h4>
+        <p class="price_3">520 ₴</p>
+        <button class="buy-btn-3">Купити</button>
+      </div>
+  
+      <!-- КАРТКА 6 -->
+      <div class="card">
+        <div class="badges">
+          <span class="badge">Новинка</span>
+          <span class="badge">Бестселер</span>
+        </div>
+        <a href="./film.html">
+            <img src="./img/краще ніж в ікно.png" alt="">
+        </a>
+        <h3_5>Краще ніж у фільмах</h3>
+        <h4>Лінн Пейнтнер</h4>
+        <p class="price">380 ₴</p>
+        <button class="buy-btn-4">Купити</button>
+      </div>
+
+  
+    </div> 
+
+    
+  </div> 
+
+
+  <div class="text_main_2">
+    Передзамовлення 
+</div>
+
+<div class="carousel-container" id="carousel-container_1" >
+  <button class="arrow left" onclick="scrollBooks(this, -1)">❮</button>
+  <button class="arrow right" onclick="scrollBooks(this, 1)">❯</button> 
+  
+    <div class="carousel" id="carousel2">
+  
+      <!-- Передзамовлення 1 -->
+      <div class="card">
+        <div class="badges">
+          <span class="badge">Передзамовлення</span>
+        </div>
+        <a href="./child.html">
+            <img src="./img/дитинство_1.png" alt="">
+        </a>
+        <h3_6>Легке дитинство</h3>
+        <h4_4>Катерина Гольцберг</h4_4>
+        <p class="price_4">399 ₴</p>
+        <p class="check">Очікується 6.04.2026</p>
+        <button class="buy-btn-5">Передзамовити</button>
+      </div>
+  
+      <!-- Передзамовлення 2 -->
+      <div class="card">
+        <div class="badges">
+          <span class="badge">Передзамовлення</span>
+        </div>
+        <a href="./boyfried.html">
+            <img src="./img/бойфренд.png" alt="">
+        </a>
+        <h3_6>Бойфренд</h3>
+        <h4_5>Фріда Мак-Фадден</h4_5>
+        <p class="price_4">459 ₴</p>
+        <p class="check">Очікується 19.03.2026</p>
+        <button class="buy-btn-5">Передзамовити</button>
+      </div>
+  
+      <!-- Перезамовлення 3 -->
+      <div class="card">
+        <div class="badges">
+            <span class="badge">Передзамовлення</span>
+        </div>
+        <a href="./chryzantemy.html">
+            <img src="./img/хризантеми.png" alt="">
+        </a>
+        <h3_6>Хризантеми</h3>
+        <h4_6>Уляна Кравченко</h4_6>
+        <p class="price_4">459 ₴</p>
+        <p class="check">Очікується 19.03.2026</p>
+        <button class="buy-btn-5">Передзамовити</button>
+      </div>
+  
+      <!-- КАРТКА 4 -->
+      <div class="card">
+        <div class="badges">
+            <span class="badge">Передзамовлення</span>
+        </div>
+        <a href="./old_books.html">
+            <img src="./img/відлуння старих книжок.png" alt="">
+        </a>
+        <h3_7>Відлуння старих книжок</h3_7>
+        <h4_7>Барбара Девіс</h4_7>
+        <p class="price_5">287 ₴</p>
+        <p class="check_1">Очікується 19.03.2026</p>
+        <button class="buy-btn-6">Передзамовити</button>
+      </div>
+  
+      <!-- Книга 5 -->
+      <div class="card">
+        <div class="badges">
+            <span class="badge">Передзамовлення</span>
+        </div>
+        <a href="./listen.html">
+            <img src="./img/послухатися.png" alt="">
+        </a>
+        <h3_7>Нам тільки послухатися</h3_7>
+        <h4_8>Наталія Макодрай</h4_8>
+        <p class="price_5">395 ₴</p>
+        <p class="check_1">Очікується 13.04.2026</p>
+        <button class="buy-btn-6">Передзамовити</button>
+      </div>
+  
+      <!-- КАРТКА 6 -->
+      <div class="card">
+        <div class="badges">
+            <span class="badge">Передзамовлення</span>
+        </div>
+        <a href="./nose.html">
+            <img src="./img/вухо.png" alt="">
+        </a>
+        <h3_8>Вухо горло ніс </h3_8>
+        <h4_8>Анастасія Стасенко</h4_8>
+        <p class="price_6">395 ₴</p>
+        <p class="check_2">Очікується 30.04.2026</p>
+        <button class="buy-btn-7">Передзамовити</button>
+      </div>
+  
+  
+    </div> <!-- закриваємо carousel -->
+  
+   
+  </div> <!-- закриваємо carousel-container -->
+
+
+
+
+
+  <div class="text_main_3">
+    Автори 
+</div>
+
+
+
+<div class="carousel-container">
+    <div class="carousel" id="carousel">
+      <div class="author_photo">
+        <div class="author_card">
+          <img src="./img/сара.png" alt="Сара">
+          <p>Сарра Джанет Маас </p>
+        </div>
+        <div class="author_card">
+          <img src="./img/фріда.png" alt="Фріда">
+          <p>Фріда Мак-Фадден</p>
+        </div>
+        <div class="author_card">
+          <img src="./img/гейзелвуд.png" alt="Гейзелвуд">
+          <p>Алі Гейзелвуд</p>
+        </div>
+        <div class="author_card">
+          <img src="./img/хван.png" alt="Хван">
+          <p>Анна Хван</p>
+        </div>
+        <div class="author_card">
+          <img src="./img/лі.png" alt="Лі">
+          <p>Лі Бардуґо</p>
+        </div>
+        <div class="author_card">
+          <img src="./img/гувер.png" alt="Гувер">
+          <p>Коллін Гувер</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <footer class="footer-container">
+        <!-- Logo and Hours -->
+        <div class="footer-logo-section">
+            <a href="./main.html" class="logo">
+                <img src="./img/лого.png" alt="Між рядків" class="logo_img">
+            </a>
+            <p>Графік роботи</p>
+            <p>Без вихідних 9:00 - 18:00</p>
+        </div>
+
+        <!-- For Customers -->
+        <div class="footer-information-customer">
+            <p>Покупцям</p>
+            <span>Про нас</span>
+            <span>Контакти</span>
+            <span>Доставка та оплата</span>
+            <span>Повернення товару</span>
+        </div>
+
+        <!-- Information -->
+        <div class="footer-information">
+            <p>Інформація</p>
+            <span>Акції та спецпропозиції</span>
+            <span>Видавництва</span>
+            <span>Серії</span>
+            <span>Автори</span>
+        </div>
+
+        <!-- Social Media -->
+        <div class="social-media-icons">
+            <img src="./img/facebook.png" alt="Facebook">
+            <img src="./img/instagram.png" alt="Instagram">
+            <img src="./img/youtube.png" alt="YouTube">
+            <img src="./img/telegram.png" alt="Telegram">
+        </div>
+    </footer>
+
+
+
+<script src="./main.js"></script>
+</body>
+</html>
